@@ -1,93 +1,34 @@
-# 👋 Hey, I'm Sai Deepak
+# Hi, I'm Sai Deepak
 
-### 🚀 Senior Designer
+**Unity & XR developer in Hyderabad, India.** I build VR training, real-time 3D and WebGL products for enterprise teams.
 
-I build **real-time 3D systems, XR experiences, and AI-integrated products** that ship to real production environments.
+- **6+ years** in real-time 3D, from mobile games to enterprise XR
+- **80+ projects** delivered since 2022, reaching 20+ markets
+- **2 GB to 30 MB:** cut a WebGL training build down for fast loading
+- **500K+ downloads** on Dot Connect Puzzle, an Android game I contributed to
 
-Not demos.
-Not experiments.
-**Production systems.**
+## Selected work
 
----
+| Project | What it is | Built with |
+|---|---|---|
+| Digital Factory | Editor tools that turn architectural blueprints into 3D factory environments | Unity, C# |
+| Anatomy Studio | Eight interactive organ models with guided tours and a presenter mode | WebXR, WebGL, JavaScript |
+| Medical XR Assistant | Voice-driven digital avatar for medical training | Unity, C#, AI |
+| [Medical Device Training](https://github.com/psdeepn/3d-interactive-pen) | Step-by-step 3D training for an injection pen | Unity, C#, WebGL |
 
-## 🧠 What I Do
+[See more on my portfolio](https://psdeepn.github.io/sdportfolio/)
 
-* 🎮 XR / VR Development (Unity, Meta Quest, OpenXR)
-* 🧩 Real-Time 3D Systems & Simulations
-* 🤖 AI + XR Integration (voice interaction, digital avatars)
-* 🌐 WebXR & Interactive WebGL Experiences
-* 🏬 Immersive Retail & Enterprise Training Systems
-* 🏗️ Digital Twin & BIM-to-Unity Pipelines
+## Skills
 
----
+**XR:** Unity, Meta Quest, OpenXR, WebXR  
+**Code:** C#, JavaScript, WebGL, HTML, CSS  
+**3D and design:** Blender, Photoshop, Premiere Pro  
+**Also:** Unity Editor tools, performance optimization, digital twins, voice and avatar systems
 
-## 🏆 Highlights
+## Recognition
 
-* 🥇 Gold Award (Highest Tier) — FTSE 100 Healthcare Client × Tech Mahindra, 2024
-* 🥈 Silver Award — FTSE 100 Healthcare Client × Tech Mahindra, 2025
-* 🥉 Bronze Award — FTSE 100 Healthcare Client × Tech Mahindra, 2023
-* 🌟 2x Service Appreciation Award — FTSE 100 Healthcare Client × Tech Mahindra
-* 🚀 80+ projects delivered since 2022, reaching 20+ markets worldwide
-* ⚡ Optimized a WebGL build from ~2GB down to ~30MB
-* 🧠 Built internal Unity Editor tooling reused across the team
-* 🧑‍🏫 Mentored two engineers from zero programming background to production-ready
+Gold (2024, highest tier), Silver (2025) and Bronze (2023) awards from a FTSE 100 healthcare client with Tech Mahindra.
 
----
+## Contact
 
-## 🛠 Tech Stack
-
-```bash
-Unity / C#
-WebGL / WebXR / JavaScript
-XR / VR — Meta Quest / OpenXR
-AI Integration (Voice, Digital Avatars)
-Blender / Photoshop / Premiere Pro
-```
-
----
-
-## 🧪 What I'm Building
-
-* 🔮 AI-powered XR systems
-* 🧠 Smart training simulations
-* 🌍 Interactive 3D web experiences
-* ⚙️ Internal automation tools
-* 🏗️ Digital twin & BIM pipelines
-
----
-
-## 📈 Philosophy
-
-> I don't just write code.
-> I build systems that scale, perform, and deliver real impact.
-
----
-
-## 🤝 Let's Connect
-
-* 💼 LinkedIn: https://www.linkedin.com/in/psdeepn/
-* 🌐 Portfolio: https://psdeepn.github.io/portfolio/
-* 📧 Email: psdeepn@outlook.com
-
----
-
-🔥 *Always building. Always improving.*
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/psdeepn/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:psdeepn@outlook.com)
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=psdeepn&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=psdeepn&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=psdeepn&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://komarev.com/ghpvc/?username=psdeepn&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/psdeepn/) · [Email](mailto:psdeepn@outlook.com)
