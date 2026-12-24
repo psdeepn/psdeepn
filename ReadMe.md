@@ -6,8 +6,8 @@
 
 ## At a glance
 
-- **6+ years** in real-time 3D, from mobile games to enterprise XR
-- **80+ projects** delivered since 2022, reaching 20+ markets
+- **7 years** in real-time 3D, from mobile games to enterprise XR
+- **100+ projects** delivered since 2022, reaching 20+ markets
 - **2 GB to 30 MB:** cut a WebGL training build down for fast loading
 - **500K+ downloads** on Dot Connect Puzzle, an Android game I contributed to
 
@@ -19,18 +19,21 @@
 | Anatomy Studio | Eight interactive organ models with guided tours and a presenter mode | WebXR, WebGL, JavaScript |
 | Medical XR Assistant | Voice-driven digital avatar for medical training | Unity, C#, AI |
 | [Medical Device Training](https://github.com/psdeepn/3d-interactive-pen) | Step-by-step 3D training for an injection pen | Unity, C#, WebGL |
+| [VR Factory and Lab Training Demo](https://psdeepn.github.io/sdportfolio/#projects) (personal) | VR prototype that teaches a production line in 14 guided steps, with scoring and hand tracking. Built with AI-assisted development | Unity 6, C#, OpenXR, URP |
+| [Festiverse](https://psdeepn.github.io/sdportfolio/#projects) (personal, in development) | Android festival game series, starting with an AR kite game. Built with AI-assisted development | Unity, C#, AR Foundation |
+| [Called It](https://psdeepn.github.io/called-it/) (personal) | Early browser card game prototype with hidden cards and a computer opponent, built with Claude Code | TypeScript, Phaser |
 
 
 ## Skills
 
-**XR:** Unity, Meta Quest, OpenXR, WebXR  
-**Code:** C#, JavaScript, WebGL, HTML, CSS  
+**XR:** Unity 6, Meta Quest, Meta XR SDK, OpenXR, WebXR, hand tracking  
+**Code:** C#, design patterns (state machine, observer, object pooling), JavaScript, WebGL, HTML, CSS, Git  
 **3D and design:** Blender, Photoshop, Premiere Pro  
-**Also:** Unity Editor tools, performance optimization, digital twins, voice and avatar systems
+**Also:** Unity Editor tools, Universal Render Pipeline (URP), performance optimization, digital twins, voice and avatar systems, AI coding tools (Claude Code)
 
 ## Recognition
 
-Gold (2024, highest tier), Silver (2025) and Bronze (2023) awards from a FTSE 100 healthcare client with Tech Mahindra.
+Gold (2024, highest tier), Silver (2026) and Bronze (2024) awards from a FTSE 100 healthcare client with Tech Mahindra.
 
 ## Work with me
 
