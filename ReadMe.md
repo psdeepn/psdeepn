@@ -21,14 +21,14 @@
 | [Medical Device Training](https://github.com/psdeepn/3d-interactive-pen) | Step-by-step 3D training for an injection pen | Unity, C#, WebGL |
 | [Busted Bumpers](https://psdeepn.itch.io/busted-bumpers) (personal) | Free arcade police chase game for Windows with 11 modes and 30 vehicles. Built with AI-assisted development | Unity 6, C#, Blender, URP |
 | [VR Factory and Lab Training Demo](https://psdeepn.github.io/sdportfolio/#projects) (personal) | VR prototype that teaches a production line in 14 guided steps, with scoring and hand tracking. Built with AI-assisted development | Unity 6, C#, OpenXR, URP |
-| [Manjha Masters](https://psdeepn.github.io/sdportfolio/#projects) (personal, in development) | Sankranti kite-fighting game for browser and Android, with AR kite hunting, online duels and a battle royale. Built with AI-assisted development | Unity 6, C#, AR Foundation |
+| [Manjha Masters](https://psdeepn.itch.io/manjha-masters) (personal, in development) | Free to play in the browser. Sankranti kite-fighting game for browser and Android, with AR kite hunting, online duels and a battle royale. Built with AI-assisted development | Unity 6, C#, AR Foundation |
 | [Called It](https://psdeepn.github.io/called-it/) (personal) | Early browser card game prototype with hidden cards and a computer opponent, built with Claude Code | TypeScript, Phaser |
 
 ### Projects in action
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4"><img src="assets/manjha-masters.gif" alt="Manjha Masters gameplay: two kites cross lines in a rooftop duel" width="100%"></a><br><b>Manjha Masters</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4">Watch the 50-second trailer</a></td>
+<td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4"><img src="assets/manjha-masters.gif" alt="Manjha Masters gameplay: two kites cross lines in a rooftop duel" width="100%"></a><br><b>Manjha Masters</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4">Watch the 50-second trailer</a> or <a href="https://psdeepn.itch.io/manjha-masters">play it free</a></td>
 <td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/busted-bumpers-trailer.mp4"><img src="assets/busted-bumpers.gif" alt="Busted Bumpers gameplay: police chase, storm driving, sky stunts and neon streets" width="100%"></a><br><b>Busted Bumpers</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/busted-bumpers-trailer.mp4">Watch the 44-second trailer</a> or <a href="https://psdeepn.itch.io/busted-bumpers">play it free</a></td>
 </tr>
 <tr>
