@@ -24,11 +24,18 @@
 | [Manjha Masters](https://psdeepn.github.io/sdportfolio/#projects) (personal, in development) | Sankranti kite-fighting game for browser and Android, with AR kite hunting, online duels and a battle royale. Built with AI-assisted development | Unity 6, C#, AR Foundation |
 | [Called It](https://psdeepn.github.io/called-it/) (personal) | Early browser card game prototype with hidden cards and a computer opponent, built with Claude Code | TypeScript, Phaser |
 
-### Manjha Masters in action
+### Projects in action
 
-<a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4"><img src="assets/manjha-masters.gif" alt="Manjha Masters gameplay: two kites cross lines in a rooftop duel" width="600"></a>
-
-[Watch the 50-second trailer](https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4"><img src="assets/manjha-masters.gif" alt="Manjha Masters gameplay: two kites cross lines in a rooftop duel" width="100%"></a><br><b>Manjha Masters</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4">Watch the 50-second trailer</a></td>
+<td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/busted-bumpers-trailer.mp4"><img src="assets/busted-bumpers.gif" alt="Busted Bumpers gameplay: police chase, storm driving, sky stunts and neon streets" width="100%"></a><br><b>Busted Bumpers</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/busted-bumpers-trailer.mp4">Watch the 44-second trailer</a> or <a href="https://psdeepn.itch.io/busted-bumpers">play it free</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/vr-factory-tour.mp4"><img src="assets/vr-factory.gif" alt="VR Factory and Lab Training Demo: a tour of the production line, lab and warehouse at three times speed" width="100%"></a><br><b>VR Factory and Lab Training Demo</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/vr-factory-tour.mp4">Watch the 24-second tour</a></td>
+<td width="50%" valign="top"><a href="https://psdeepn.github.io/called-it/"><img src="assets/called-it.gif" alt="Called It gameplay: playing cards against the bot to win the number of rounds called" width="100%"></a><br><b>Called It</b><br><a href="https://psdeepn.github.io/called-it/">Play it in your browser</a></td>
+</tr>
+</table>
 
 ## Skills
 
