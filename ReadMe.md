@@ -28,7 +28,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4"><img src="assets/manjha-masters.gif" alt="Manjha Masters gameplay: two kites cross lines in a rooftop duel" width="100%"></a><br><b>Manjha Masters</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4">Watch the 50-second trailer</a> or <a href="https://psdeepn.itch.io/manjha-masters">play it free</a></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=ZCQu882Z1C0"><img src="assets/manjha-masters.gif" alt="Manjha Masters gameplay: two kites cross lines in a rooftop duel" width="100%"></a><br><b>Manjha Masters</b><br><a href="https://www.youtube.com/watch?v=ZCQu882Z1C0">Watch the trailer</a> or <a href="https://psdeepn.itch.io/manjha-masters">play it free</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=_qa3W1mD8jA"><img src="assets/busted-bumpers.gif" alt="Busted Bumpers gameplay: police chase, storm driving, sky stunts and neon streets" width="100%"></a><br><b>Busted Bumpers</b><br><a href="https://www.youtube.com/watch?v=_qa3W1mD8jA">Watch the 44-second trailer</a> or <a href="https://psdeepn.itch.io/busted-bumpers">play it free</a></td>
 </tr>
 <tr>
