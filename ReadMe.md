@@ -24,6 +24,11 @@
 | [Manjha Masters](https://psdeepn.github.io/sdportfolio/#projects) (personal, in development) | Sankranti kite-fighting game for browser and Android, with AR kite hunting, online duels and a battle royale. Built with AI-assisted development | Unity 6, C#, AR Foundation |
 | [Called It](https://psdeepn.github.io/called-it/) (personal) | Early browser card game prototype with hidden cards and a computer opponent, built with Claude Code | TypeScript, Phaser |
 
+### Manjha Masters in action
+
+<a href="https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4"><img src="assets/manjha-masters.gif" alt="Manjha Masters gameplay: two kites cross lines in a rooftop duel" width="600"></a>
+
+[Watch the 50-second trailer](https://psdeepn.github.io/sdportfolio/Images/manjha-masters-trailer.mp4)
 
 ## Skills
 
