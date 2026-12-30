@@ -21,7 +21,7 @@
 | [Medical Device Training](https://github.com/psdeepn/3d-interactive-pen) | Step-by-step 3D training for an injection pen | Unity, C#, WebGL |
 | [Busted Bumpers](https://psdeepn.itch.io/busted-bumpers) (personal) | Free arcade police chase game for Windows with 11 modes and 30 vehicles. Built with AI-assisted development | Unity 6, C#, Blender, URP |
 | [VR Factory and Lab Training Demo](https://psdeepn.github.io/sdportfolio/#projects) (personal) | VR prototype that teaches a production line in 14 guided steps, with scoring and hand tracking. Built with AI-assisted development | Unity 6, C#, OpenXR, URP |
-| [Festiverse](https://psdeepn.github.io/sdportfolio/#projects) (personal, in development) | Android festival game series, starting with an AR kite game. Built with AI-assisted development | Unity, C#, AR Foundation |
+| [Manjha Masters](https://psdeepn.github.io/sdportfolio/#projects) (personal, in development) | Sankranti kite-fighting game for browser and Android, with AR kite hunting, online duels and a battle royale. Built with AI-assisted development | Unity 6, C#, AR Foundation |
 | [Called It](https://psdeepn.github.io/called-it/) (personal) | Early browser card game prototype with hidden cards and a computer opponent, built with Claude Code | TypeScript, Phaser |
 
 
