@@ -23,6 +23,7 @@
 | [VR Factory and Lab Training Demo](https://psdeepn.github.io/sdportfolio/#projects) (personal) | VR prototype that teaches a production line in 14 guided steps, with scoring and hand tracking. Built with AI-assisted development | Unity 6, C#, OpenXR, URP |
 | [Manjha Masters](https://psdeepn.itch.io/manjha-masters) (personal, in development) | Free to play in the browser. Sankranti kite-fighting game for browser and Android, with AR kite hunting, online duels and a battle royale. Built with AI-assisted development | Unity 6, C#, AR Foundation |
 | [Cuboidal Drift Remix](https://psdeepn.itch.io/cuboidal-drift-remix) (personal) | Free browser game. A remix of [Cuboidal Drift](https://virejdasani.itch.io/cuboidaldrift) by Virej Dasani, with four new levels, Blender models and colour themes. Built with AI-assisted development | Unity 6, C#, WebGL, Blender |
+| [Huebreaker](https://psdeepn.itch.io/huebreaker) (personal) | Free to play in the browser or on Windows. Endless runner where you smash what matches your colour and dodge the rest, with three heroes and five modes. Built with AI-assisted development | Unity 6, C#, Blender, URP, WebGL |
 | [Called It](https://psdeepn.github.io/called-it/) (personal) | Early browser card game prototype with hidden cards and a computer opponent, built with Claude Code | TypeScript, Phaser |
 
 ### Projects in action
@@ -38,6 +39,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/cuboidal-drift-remix-trailer.mp4"><img src="assets/cuboidal-drift-remix.gif" alt="Cuboidal Drift Remix gameplay: a hover pod dodging spinners, outrunning crumbling tiles and using bounce pads" width="100%"></a><br><b>Cuboidal Drift Remix</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/cuboidal-drift-remix-trailer.mp4">Watch the 48-second trailer</a> or <a href="https://psdeepn.itch.io/cuboidal-drift-remix">play it free</a></td>
+<td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/huebreaker-trailer.mp4"><img src="assets/huebreaker.gif" alt="Huebreaker gameplay: a hero runs along a stone road over water, smashing obstacles that match its colour" width="100%"></a><br><b>Huebreaker</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/huebreaker-trailer.mp4">Watch the 28-second trailer</a> or <a href="https://psdeepn.itch.io/huebreaker">play it free</a></td>
 </tr>
 </table>
 
