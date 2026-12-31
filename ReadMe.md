@@ -22,6 +22,7 @@
 | [Busted Bumpers](https://psdeepn.itch.io/busted-bumpers) (personal) | Free arcade police chase game for Windows with 11 modes and 30 vehicles. Built with AI-assisted development | Unity 6, C#, Blender, URP |
 | [VR Factory and Lab Training Demo](https://psdeepn.github.io/sdportfolio/#projects) (personal) | VR prototype that teaches a production line in 14 guided steps, with scoring and hand tracking. Built with AI-assisted development | Unity 6, C#, OpenXR, URP |
 | [Manjha Masters](https://psdeepn.itch.io/manjha-masters) (personal, in development) | Free to play in the browser. Sankranti kite-fighting game for browser and Android, with AR kite hunting, online duels and a battle royale. Built with AI-assisted development | Unity 6, C#, AR Foundation |
+| [Cuboidal Drift Remix](https://psdeepn.itch.io/cuboidal-drift-remix) (personal) | Free browser game. A remix of [Cuboidal Drift](https://virejdasani.itch.io/cuboidaldrift) by Virej Dasani, with four new levels, Blender models and colour themes. Built with AI-assisted development | Unity 6, C#, WebGL, Blender |
 | [Called It](https://psdeepn.github.io/called-it/) (personal) | Early browser card game prototype with hidden cards and a computer opponent, built with Claude Code | TypeScript, Phaser |
 
 ### Projects in action
@@ -34,6 +35,9 @@
 <tr>
 <td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/vr-factory-tour.mp4"><img src="assets/vr-factory.gif" alt="VR Factory and Lab Training Demo: a tour of the production line, lab and warehouse at three times speed" width="100%"></a><br><b>VR Factory and Lab Training Demo</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/vr-factory-tour.mp4">Watch the 24-second tour</a></td>
 <td width="50%" valign="top"><a href="https://psdeepn.github.io/called-it/"><img src="assets/called-it.gif" alt="Called It gameplay: playing cards against the bot to win the number of rounds called" width="100%"></a><br><b>Called It</b><br><a href="https://psdeepn.github.io/called-it/">Play it in your browser</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/cuboidal-drift-remix-trailer.mp4"><img src="assets/cuboidal-drift-remix.gif" alt="Cuboidal Drift Remix gameplay: a hover pod dodging spinners, outrunning crumbling tiles and using bounce pads" width="100%"></a><br><b>Cuboidal Drift Remix</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/cuboidal-drift-remix-trailer.mp4">Watch the 48-second trailer</a> or <a href="https://psdeepn.itch.io/cuboidal-drift-remix">play it free</a></td>
 </tr>
 </table>
 
