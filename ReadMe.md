@@ -24,6 +24,7 @@
 | [Manjha Masters](https://psdeepn.itch.io/manjha-masters) (personal, in development) | Free to play in the browser. Sankranti kite-fighting game for browser and Android, with AR kite hunting, online duels and a battle royale. Built with AI-assisted development | Unity 6, C#, AR Foundation |
 | [Cuboidal Drift Remix](https://psdeepn.itch.io/cuboidal-drift-remix) (personal) | Free browser game. By Khanna Studios (Sai Deepak). A remix of an open-source game, with four new levels, Blender models and colour themes. Built with AI-assisted development | Unity 6, C#, WebGL, Blender |
 | [Huebreaker](https://psdeepn.itch.io/huebreaker) (personal) | Free to play in the browser or on Windows. Endless runner where you smash what matches your colour and dodge the rest, with three heroes and five modes. Built with AI-assisted development | Unity 6, C#, Blender, URP, WebGL |
+| [Bloodsunder](https://psdeepn.itch.io/bloodsunder) (personal) | Free hack-and-slash platformer for Windows. By Khanna Studios (Sai Deepak). A remix of an open-source game, with six worlds and a three-stage dragon boss. Built with AI-assisted development | Unity 6, C#, Blender |
 | [Called It](https://psdeepn.github.io/called-it/) (personal) | Early browser card game prototype with hidden cards and a computer opponent, built with Claude Code | TypeScript, Phaser |
 
 ### Projects in action
@@ -40,6 +41,9 @@
 <tr>
 <td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/cuboidal-drift-remix-trailer.mp4"><img src="assets/cuboidal-drift-remix.gif" alt="Cuboidal Drift Remix gameplay: a hover pod dodging spinners, outrunning crumbling tiles and using bounce pads" width="100%"></a><br><b>Cuboidal Drift Remix</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/cuboidal-drift-remix-trailer.mp4">Watch the 48-second trailer</a> or <a href="https://psdeepn.itch.io/cuboidal-drift-remix">play it free</a></td>
 <td width="50%" valign="top"><a href="https://psdeepn.github.io/sdportfolio/Images/huebreaker-trailer.mp4"><img src="assets/huebreaker.gif" alt="Huebreaker gameplay: a hero runs along a stone road over water, smashing obstacles that match its colour" width="100%"></a><br><b>Huebreaker</b><br><a href="https://psdeepn.github.io/sdportfolio/Images/huebreaker-trailer.mp4">Watch the 28-second trailer</a> or <a href="https://psdeepn.itch.io/huebreaker">play it free</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=_eB7GrTESnA"><img src="assets/bloodsunder.gif" alt="Bloodsunder gameplay: sword fights on floating ruins, a lava forge, frozen wheels and a bone dragon" width="100%"></a><br><b>Bloodsunder</b><br><a href="https://www.youtube.com/watch?v=_eB7GrTESnA">Watch the 45-second trailer</a> or <a href="https://psdeepn.itch.io/bloodsunder">play it free</a></td>
 </tr>
 </table>
 
